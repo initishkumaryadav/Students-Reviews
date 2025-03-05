@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View in details</details></title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+    <form method="POST" action="/post/<%=post.id%>?_method=PATCH">
+    <div class="Update">
+    <h1>Here is details of <%=post.username%></h1>
+    <h2>User ID:<%=post.id%></h2>
+    <h2>Username:<%=post.username%></h2>
+    <textarea id="post1" name="content" rows="5" cols="33"><%=post.content%></textarea>
+    <button>Submit</button>
+    </div>
+    </form>
+</body>
+</html>
